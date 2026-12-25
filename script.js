@@ -104,8 +104,8 @@ const terminalLines = [
   { type: 'cmd', text: './load_profile.py' },
   { type: 'out', text: 'name        : Mohammed Ahmed Hejairi' },
   { type: 'out', text: 'role        : Quant Research · Financial Data Science' },
-  { type: 'out', text: 'model       : real_estate_valuation.xgb' },
-  { type: 'out', text: 'accuracy_gain: +70%  (SHAP-validated)' },
+  { type: 'out', text: 'model       : btc_volatility_48h.xgb' },
+  { type: 'out', text: 'rmse_vs_ewma: -11%  (out-of-sample)' },
   { type: 'out', text: 'status      : open_to_work = True' },
 ];
 
@@ -171,7 +171,7 @@ if (reduceMotion) {
 // ---------------- Ticker tape ----------------
 const tickerItems = [
   'CAP RATE', 'NPV', 'CASH-ON-CASH RETURN', 'XGBOOST', 'SHAP ANALYSIS',
-  'ECONOMETRICS', 'PREDICTIVE MODELING', '+70% ACCURACY', 'PYTHON', 'SQL',
+  'ECONOMETRICS', 'PREDICTIVE MODELING', 'VOLATILITY FORECASTING', 'PYTHON', 'SQL',
   'R', 'TABLEAU', 'POWER BI', 'BAYANATI', 'QUANT SOCIETY',
 ];
 
